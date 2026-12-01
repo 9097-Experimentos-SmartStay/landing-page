@@ -1,5 +1,22 @@
 @import 'tailwindcss';
 
+/* Self-hosted variable fonts, latin subset (Spanish and English text). */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 600 700;
+  font-display: swap;
+  src: url('/fonts/montserrat-latin.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/open-sans-latin.woff2') format('woff2');
+}
+
 /* Brand tokens (Report, chapter 4.1 Style Guidelines). The "strong" variants are
    darker shades used when white text sits on top, to meet WCAG AA contrast. */
 @theme {
@@ -130,11 +147,12 @@
     @apply mt-1 text-sm font-medium text-red-700;
   }
 
+  /* The hero photo is an <img> in index.html; this is its dark overlay and the color shown before it loads. */
   .hero-bg {
-    background-image:
-      linear-gradient(rgb(15 23 42 / 0.78), rgb(27 38 96 / 0.85)),
-      url('https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=1600&auto=format&fit=crop');
-    background-size: cover;
-    background-position: center;
+    background-color: var(--color-brand-navy);
+  }
+
+  .hero-overlay {
+    background-image: linear-gradient(rgb(15 23 42 / 0.78), rgb(27 38 96 / 0.85));
   }
 }
