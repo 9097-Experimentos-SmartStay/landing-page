@@ -97,8 +97,8 @@ function initHeroChoices() {
 }
 
 /**
- * "Download the app": links to the store page when VITE_APP_DOWNLOAD_URL is
- * set; otherwise shows an honest "coming soon" message instead of a fake link.
+ * "Download the app": links to the Android APK (APP_DOWNLOAD_URL, the latest
+ * GitHub release by default); with an empty URL it shows an honest "coming soon" message.
  */
 function initAppDownload() {
   for (const trigger of document.querySelectorAll('[data-app-download]')) {

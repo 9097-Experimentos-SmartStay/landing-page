@@ -29,7 +29,8 @@ const DEFAULTS = Object.freeze({
   // Real Cal.com event "Demo SmartStay" (30 min).
   CALCOM_URL: 'https://cal.com/piero-sulca-sanchez-rhh1nt/demo-smartstay',
   WEB_APP_URL: 'https://smartstay-movildev-web.vercel.app',
-  APP_DOWNLOAD_URL: '',
+  // Latest release of the SmartStay mobile app (Android APK) on GitHub.
+  APP_DOWNLOAD_URL: 'https://github.com/9097-Experimentos-SmartStay/mobile/releases/latest/download/smartstay.apk',
   TESTIMONIAL_VIDEO_URL: '',
   PRODUCT_VIDEO_URL: '',
 });

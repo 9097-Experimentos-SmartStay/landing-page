@@ -54,12 +54,12 @@ export default {
   admin_benefit3_desc: 'Automatic registration and mobile room access, with no queues at the front desk.',
   admin_benefit4_title: 'Energy under control',
   admin_benefit4_desc: 'Monitor temperature, lighting and consumption in every room with IoT sensors.',
-  admin_roi_title: 'Return on investment (ROI)',
+  admin_roi_title: 'Return on investment (ROI): our targets',
   admin_roi_lead:
     'Less operational time and lower energy use, without investing in traditional POS/PMS systems: SmartStay runs on a low-cost IoT gateway.',
-  admin_roi_checkin_label: 'Average check-in time',
-  admin_roi_productivity_label: 'Housekeeping and task assignment productivity',
-  admin_roi_satisfaction_label: 'Guest satisfaction',
+  admin_roi_checkin_label: 'Target: average check-in time',
+  admin_roi_productivity_label: 'Target: housekeeping and task assignment productivity',
+  admin_roi_satisfaction_label: 'Target: guest satisfaction',
   admin_roi_disclaimer:
     'Impact targets defined in our user research (Lean UX hypotheses). We validate them through pilots; actual results depend on each hotel.',
   admin_stories_title: 'Success stories',
@@ -122,8 +122,8 @@ export default {
   solutions_item_analytics: 'Advanced analytics',
 
   // --- Success stories (US-26) ---
-  stories_title: 'Results you can expect',
-  stories_lead: 'Browse cases by type of property, with data on cost savings, satisfaction and time.',
+  stories_title: 'How SmartStay applies',
+  stories_lead: 'Illustrative cases by type of property, with cost, satisfaction and time targets.',
   stories_disclaimer:
     'Illustrative cases: they describe typical properties and their metrics reflect the impact targets of our pilots. We will replace them with real cases, authorised by each hotel, as they are published.',
   stories_filter_label: 'Filter by type of property',
