@@ -55,12 +55,12 @@ export default {
   admin_benefit3_desc: 'Registro automático y acceso a la habitación desde el móvil, sin colas en recepción.',
   admin_benefit4_title: 'Energía bajo control',
   admin_benefit4_desc: 'Monitorea temperatura, iluminación y consumo de cada habitación con sensores IoT.',
-  admin_roi_title: 'Retorno de inversión (ROI)',
+  admin_roi_title: 'Retorno de inversión (ROI): nuestras metas',
   admin_roi_lead:
     'Menos tiempo operativo y menos consumo energético, sin invertir en sistemas POS/PMS tradicionales: SmartStay funciona con un gateway IoT de bajo costo.',
-  admin_roi_checkin_label: 'Tiempo promedio de check-in',
-  admin_roi_productivity_label: 'Productividad en limpieza y asignación de tareas',
-  admin_roi_satisfaction_label: 'Satisfacción del huésped',
+  admin_roi_checkin_label: 'Meta: tiempo promedio de check-in',
+  admin_roi_productivity_label: 'Meta: productividad en limpieza y asignación de tareas',
+  admin_roi_satisfaction_label: 'Meta: satisfacción del huésped',
   admin_roi_disclaimer:
     'Metas de impacto definidas en nuestra investigación de usuarios (hipótesis Lean UX). Las validamos con pilotos; el resultado real depende de cada hotel.',
   admin_stories_title: 'Casos de éxito',
@@ -123,8 +123,8 @@ export default {
   solutions_item_analytics: 'Analítica avanzada',
 
   // --- Success stories (US-26) ---
-  stories_title: 'Resultados que puedes esperar',
-  stories_lead: 'Revisa casos por tipo de alojamiento, con datos de ahorro de costos, satisfacción y tiempo.',
+  stories_title: 'Cómo se aplica SmartStay',
+  stories_lead: 'Casos ilustrativos por tipo de alojamiento, con las metas de ahorro de costos, satisfacción y tiempo.',
   stories_disclaimer:
     'Casos ilustrativos: describen hoteles tipo y sus métricas reflejan las metas de impacto de nuestros pilotos. Los reemplazaremos por casos reales, con autorización de cada hotel, a medida que se publiquen.',
   stories_filter_label: 'Filtrar por tipo de alojamiento',
